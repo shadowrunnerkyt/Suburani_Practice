@@ -1,0 +1,1984 @@
+[
+  {
+    "chapter": 1,
+    "words": [
+      {
+        "latin": "dormio",
+        "english": [
+          "I sleep"
+        ]
+      },
+      {
+        "latin": "ego",
+        "english": [
+          "I"
+        ]
+      },
+      {
+        "latin": "frater",
+        "english": [
+          "brother"
+        ]
+      },
+      {
+        "latin": "hora",
+        "english": [
+          "hour"
+        ]
+      },
+      {
+        "latin": "in",
+        "english": [
+          "in",
+          "on"
+        ]
+      },
+      {
+        "latin": "insula",
+        "english": [
+          "apartment building"
+        ]
+      },
+      {
+        "latin": "laboro",
+        "english": [
+          "I work"
+        ]
+      },
+      {
+        "latin": "lego",
+        "english": [
+          "I read"
+        ]
+      },
+      {
+        "latin": "meus",
+        "english": [
+          "my"
+        ]
+      },
+      {
+        "latin": "non",
+        "english": [
+          "not"
+        ]
+      },
+      {
+        "latin": "pater",
+        "english": [
+          "father"
+        ]
+      },
+      {
+        "latin": "rideo",
+        "english": [
+          "I laugh",
+          "I smile"
+        ]
+      },
+      {
+        "latin": "servus",
+        "english": [
+          "enslaved man",
+          "slave"
+        ]
+      },
+      {
+        "latin": "tu",
+        "english": [
+          "you (singular)"
+        ]
+      },
+      {
+        "latin": "turba",
+        "english": [
+          "crowd"
+        ]
+      },
+      {
+        "latin": "ubi",
+        "english": [
+          "where"
+        ]
+      },
+      {
+        "latin": "via",
+        "english": [
+          "street",
+          "road"
+        ]
+      },
+      {
+        "latin": "sum",
+        "english": [
+          "I am"
+        ]
+      },
+      {
+        "latin": "es",
+        "english": [
+          "you are"
+        ]
+      },
+      {
+        "latin": "est",
+        "english": [
+          "he is",
+          "she is",
+          "it is"
+        ]
+      }
+    ]
+  },
+  {
+    "chapter": 2,
+    "words": [
+      {
+        "latin": "cado",
+        "english": [
+          "I fall"
+        ]
+      },
+      {
+        "latin": "cibus",
+        "english": [
+          "food"
+        ]
+      },
+      {
+        "latin": "duco",
+        "english": [
+          "I lead"
+        ]
+      },
+      {
+        "latin": "et",
+        "english": [
+          "and"
+        ]
+      },
+      {
+        "latin": "filia",
+        "english": [
+          "daughter"
+        ]
+      },
+      {
+        "latin": "filius",
+        "english": [
+          "son"
+        ]
+      },
+      {
+        "latin": "forum",
+        "english": [
+          "marketplace",
+          "forum"
+        ]
+      },
+      {
+        "latin": "habeo",
+        "english": [
+          "I have"
+        ]
+      },
+      {
+        "latin": "habito",
+        "english": [
+          "I live"
+        ]
+      },
+      {
+        "latin": "intro",
+        "english": [
+          "I enter"
+        ]
+      },
+      {
+        "latin": "magnus",
+        "english": [
+          "large",
+          "big",
+          "great"
+        ]
+      },
+      {
+        "latin": "pecunia",
+        "english": [
+          "money"
+        ]
+      },
+      {
+        "latin": "quaero",
+        "english": [
+          "I search for",
+          "I ask"
+        ]
+      },
+      {
+        "latin": "quoque",
+        "english": [
+          "also",
+          "too"
+        ]
+      },
+      {
+        "latin": "saluto",
+        "english": [
+          "I greet"
+        ]
+      },
+      {
+        "latin": "sed",
+        "english": [
+          "but"
+        ]
+      },
+      {
+        "latin": "specto",
+        "english": [
+          "I watch"
+        ]
+      },
+      {
+        "latin": "video",
+        "english": [
+          "I see"
+        ]
+      },
+      {
+        "latin": "vinum",
+        "english": [
+          "wine"
+        ]
+      },
+      {
+        "latin": "voco",
+        "english": [
+          "I call"
+        ]
+      }
+    ]
+  },
+  {
+    "chapter": 3,
+    "words": [
+      {
+        "latin": "ambulo",
+        "english": [
+          "I walk"
+        ]
+      },
+      {
+        "latin": "amicus",
+        "english": [
+          "friend"
+        ]
+      },
+      {
+        "latin": "ancilla",
+        "english": [
+          "enslaved woman"
+        ]
+      },
+      {
+        "latin": "clamo",
+        "english": [
+          "I shout"
+        ]
+      },
+      {
+        "latin": "clamor",
+        "english": [
+          "shouting",
+          "noise"
+        ]
+      },
+      {
+        "latin": "cum",
+        "english": [
+          "with"
+        ]
+      },
+      {
+        "latin": "curro",
+        "english": [
+          "I run"
+        ]
+      },
+      {
+        "latin": "dico",
+        "english": [
+          "I say"
+        ]
+      },
+      {
+        "latin": "equus",
+        "english": [
+          "horse"
+        ]
+      },
+      {
+        "latin": "festino",
+        "english": [
+          "I hurry"
+        ]
+      },
+      {
+        "latin": "gladius",
+        "english": [
+          "sword"
+        ]
+      },
+      {
+        "latin": "infelix",
+        "english": [
+          "unhappy",
+          "unlucky"
+        ]
+      },
+      {
+        "latin": "laetus",
+        "english": [
+          "happy"
+        ]
+      },
+      {
+        "latin": "multus",
+        "english": [
+          "many",
+          "much"
+        ]
+      },
+      {
+        "latin": "omnis",
+        "english": [
+          "all",
+          "every"
+        ]
+      },
+      {
+        "latin": "per",
+        "english": [
+          "through"
+        ]
+      },
+      {
+        "latin": "primus",
+        "english": [
+          "first"
+        ]
+      },
+      {
+        "latin": "senator",
+        "english": [
+          "senator"
+        ]
+      },
+      {
+        "latin": "urbs",
+        "english": [
+          "city"
+        ]
+      },
+      {
+        "latin": "vinco",
+        "english": [
+          "I win",
+          "I conquer"
+        ]
+      }
+    ]
+  },
+  {
+    "chapter": 4,
+    "words": [
+      {
+        "latin": "ad",
+        "english": [
+          "to",
+          "towards"
+        ]
+      },
+      {
+        "latin": "adsum",
+        "english": [
+          "I am present"
+        ]
+      },
+      {
+        "latin": "deus",
+        "english": [
+          "god"
+        ]
+      },
+      {
+        "latin": "dominus",
+        "english": [
+          "master"
+        ]
+      },
+      {
+        "latin": "donum",
+        "english": [
+          "gift"
+        ]
+      },
+      {
+        "latin": "laudo",
+        "english": [
+          "I praise"
+        ]
+      },
+      {
+        "latin": "nos",
+        "english": [
+          "we",
+          "us"
+        ]
+      },
+      {
+        "latin": "parvus",
+        "english": [
+          "small"
+        ]
+      },
+      {
+        "latin": "periculum",
+        "english": [
+          "danger"
+        ]
+      },
+      {
+        "latin": "perterritus",
+        "english": [
+          "terrified"
+        ]
+      },
+      {
+        "latin": "puella",
+        "english": [
+          "girl"
+        ]
+      },
+      {
+        "latin": "quod",
+        "english": [
+          "because"
+        ]
+      },
+      {
+        "latin": "rex",
+        "english": [
+          "king"
+        ]
+      },
+      {
+        "latin": "Romanus",
+        "english": [
+          "Roman"
+        ]
+      },
+      {
+        "latin": "subito",
+        "english": [
+          "suddenly"
+        ]
+      },
+      {
+        "latin": "templum",
+        "english": [
+          "temple"
+        ]
+      },
+      {
+        "latin": "teneo",
+        "english": [
+          "I hold"
+        ]
+      },
+      {
+        "latin": "tollo",
+        "english": [
+          "I lift"
+        ]
+      },
+      {
+        "latin": "venio",
+        "english": [
+          "I come"
+        ]
+      },
+      {
+        "latin": "vos",
+        "english": [
+          "you (plural)"
+        ]
+      }
+    ]
+  },
+  {
+    "chapter": 5,
+    "words": [
+      {
+        "latin": "aqua",
+        "english": [
+          "water"
+        ]
+      },
+      {
+        "latin": "audio",
+        "english": [
+          "I hear"
+        ]
+      },
+      {
+        "latin": "cupio",
+        "english": [
+          "I desire"
+        ]
+      },
+      {
+        "latin": "custos",
+        "english": [
+          "guard"
+        ]
+      },
+      {
+        "latin": "debeo",
+        "english": [
+          "I owe"
+        ]
+      },
+      {
+        "latin": "do",
+        "english": [
+          "I give"
+        ]
+      },
+      {
+        "latin": "effugio",
+        "english": [
+          "I escape"
+        ]
+      },
+      {
+        "latin": "iuvenis",
+        "english": [
+          "young person"
+        ]
+      },
+      {
+        "latin": "maneo",
+        "english": [
+          "I remain"
+        ]
+      },
+      {
+        "latin": "nemo",
+        "english": [
+          "nobody",
+          "no one"
+        ]
+      },
+      {
+        "latin": "nolo",
+        "english": [
+          "I do not want"
+        ]
+      },
+      {
+        "latin": "nox",
+        "english": [
+          "night"
+        ]
+      },
+      {
+        "latin": "porto",
+        "english": [
+          "I carry"
+        ]
+      },
+      {
+        "latin": "possum",
+        "english": [
+          "I can"
+        ]
+      },
+      {
+        "latin": "pulcher",
+        "english": [
+          "beautiful",
+          "handsome"
+        ]
+      },
+      {
+        "latin": "respondeo",
+        "english": [
+          "I reply"
+        ]
+      },
+      {
+        "latin": "taceo",
+        "english": [
+          "I am silent"
+        ]
+      },
+      {
+        "latin": "timeo",
+        "english": [
+          "I fear"
+        ]
+      },
+      {
+        "latin": "vendo",
+        "english": [
+          "I sell"
+        ]
+      },
+      {
+        "latin": "volo",
+        "english": [
+          "I want"
+        ]
+      }
+    ]
+  },
+  {
+    "chapter": 6,
+    "words": [
+      {
+        "latin": "ab",
+        "english": [
+          "away from"
+        ]
+      },
+      {
+        "latin": "capio",
+        "english": [
+          "I take"
+        ]
+      },
+      {
+        "latin": "dies",
+        "english": [
+          "day"
+        ]
+      },
+      {
+        "latin": "discedo",
+        "english": [
+          "I depart"
+        ]
+      },
+      {
+        "latin": "ex",
+        "english": [
+          "out of"
+        ]
+      },
+      {
+        "latin": "exspecto",
+        "english": [
+          "I wait for"
+        ]
+      },
+      {
+        "latin": "facio",
+        "english": [
+          "I make",
+          "I do"
+        ]
+      },
+      {
+        "latin": "iam",
+        "english": [
+          "already"
+        ]
+      },
+      {
+        "latin": "inquit",
+        "english": [
+          "says"
+        ]
+      },
+      {
+        "latin": "maritus",
+        "english": [
+          "husband"
+        ]
+      },
+      {
+        "latin": "mater",
+        "english": [
+          "mother"
+        ]
+      },
+      {
+        "latin": "prope",
+        "english": [
+          "near"
+        ]
+      },
+      {
+        "latin": "rogo",
+        "english": [
+          "I ask"
+        ]
+      },
+      {
+        "latin": "sedeo",
+        "english": [
+          "I sit"
+        ]
+      },
+      {
+        "latin": "sto",
+        "english": [
+          "I stand"
+        ]
+      },
+      {
+        "latin": "totus",
+        "english": [
+          "whole"
+        ]
+      },
+      {
+        "latin": "tristis",
+        "english": [
+          "sad"
+        ]
+      },
+      {
+        "latin": "tuus",
+        "english": [
+          "your"
+        ]
+      },
+      {
+        "latin": "uxor",
+        "english": [
+          "wife"
+        ]
+      }
+    ]
+  },
+  {
+    "chapter": 7,
+    "words": [
+      {
+        "latin": "appropinquo",
+        "english": [
+          "I approach"
+        ]
+      },
+      {
+        "latin": "cur",
+        "english": [
+          "why"
+        ]
+      },
+      {
+        "latin": "epistula",
+        "english": [
+          "letter"
+        ]
+      },
+      {
+        "latin": "homo",
+        "english": [
+          "person"
+        ]
+      },
+      {
+        "latin": "ingens",
+        "english": [
+          "huge"
+        ]
+      },
+      {
+        "latin": "miles",
+        "english": [
+          "soldier"
+        ]
+      },
+      {
+        "latin": "minime",
+        "english": [
+          "no"
+        ]
+      },
+      {
+        "latin": "narro",
+        "english": [
+          "I tell"
+        ]
+      },
+      {
+        "latin": "nauta",
+        "english": [
+          "sailor"
+        ]
+      },
+      {
+        "latin": "nunc",
+        "english": [
+          "now"
+        ]
+      },
+      {
+        "latin": "olim",
+        "english": [
+          "once"
+        ]
+      },
+      {
+        "latin": "pars",
+        "english": [
+          "part"
+        ]
+      },
+      {
+        "latin": "puer",
+        "english": [
+          "boy"
+        ]
+      },
+      {
+        "latin": "pugno",
+        "english": [
+          "I fight"
+        ]
+      },
+      {
+        "latin": "res",
+        "english": [
+          "thing"
+        ]
+      },
+      {
+        "latin": "saepe",
+        "english": [
+          "often"
+        ]
+      },
+      {
+        "latin": "silva",
+        "english": [
+          "forest"
+        ]
+      },
+      {
+        "latin": "tum",
+        "english": [
+          "then"
+        ]
+      },
+      {
+        "latin": "vehementer",
+        "english": [
+          "violently"
+        ]
+      }
+    ]
+  },
+  {
+    "chapter": 8,
+    "words": [
+      {
+        "latin": "ago",
+        "english": [
+          "I do"
+        ]
+      },
+      {
+        "latin": "bibo",
+        "english": [
+          "I drink"
+        ]
+      },
+      {
+        "latin": "conspicio",
+        "english": [
+          "I notice"
+        ]
+      },
+      {
+        "latin": "de",
+        "english": [
+          "about"
+        ]
+      },
+      {
+        "latin": "domus",
+        "english": [
+          "home"
+        ]
+      },
+      {
+        "latin": "eam",
+        "english": [
+          "her"
+        ]
+      },
+      {
+        "latin": "eum",
+        "english": [
+          "him"
+        ]
+      },
+      {
+        "latin": "gero",
+        "english": [
+          "I wear"
+        ]
+      },
+      {
+        "latin": "iaceo",
+        "english": [
+          "I lie down"
+        ]
+      },
+      {
+        "latin": "incendo",
+        "english": [
+          "I burn"
+        ]
+      },
+      {
+        "latin": "mox",
+        "english": [
+          "soon"
+        ]
+      },
+      {
+        "latin": "nihil",
+        "english": [
+          "nothing"
+        ]
+      },
+      {
+        "latin": "noster",
+        "english": [
+          "our"
+        ]
+      },
+      {
+        "latin": "porta",
+        "english": [
+          "gate"
+        ]
+      },
+      {
+        "latin": "postquam",
+        "english": [
+          "after"
+        ]
+      },
+      {
+        "latin": "procedo",
+        "english": [
+          "I proceed"
+        ]
+      },
+      {
+        "latin": "senex",
+        "english": [
+          "old person"
+        ]
+      },
+      {
+        "latin": "surgo",
+        "english": [
+          "I get up"
+        ]
+      },
+      {
+        "latin": "tandem",
+        "english": [
+          "finally"
+        ]
+      },
+      {
+        "latin": "trans",
+        "english": [
+          "across"
+        ]
+      }
+    ]
+  },
+  {
+    "chapter": 9,
+    "words": [
+      {
+        "latin": "advenio",
+        "english": [
+          "I arrive"
+        ]
+      },
+      {
+        "latin": "civis",
+        "english": [
+          "citizen"
+        ]
+      },
+      {
+        "latin": "difficilis",
+        "english": [
+          "difficult"
+        ]
+      },
+      {
+        "latin": "domina",
+        "english": [
+          "mistress"
+        ]
+      },
+      {
+        "latin": "gravis",
+        "english": [
+          "heavy"
+        ]
+      },
+      {
+        "latin": "hostis",
+        "english": [
+          "enemy"
+        ]
+      },
+      {
+        "latin": "imperator",
+        "english": [
+          "emperor"
+        ]
+      },
+      {
+        "latin": "iratus",
+        "english": [
+          "angry"
+        ]
+      },
+      {
+        "latin": "iter",
+        "english": [
+          "journey"
+        ]
+      },
+      {
+        "latin": "lacrimo",
+        "english": [
+          "I cry"
+        ]
+      },
+      {
+        "latin": "liberi",
+        "english": [
+          "children"
+        ]
+      },
+      {
+        "latin": "medius",
+        "english": [
+          "middle"
+        ]
+      },
+      {
+        "latin": "nuntius",
+        "english": [
+          "messenger"
+        ]
+      },
+      {
+        "latin": "pauci",
+        "english": [
+          "few"
+        ]
+      },
+      {
+        "latin": "peto",
+        "english": [
+          "I seek"
+        ]
+      },
+      {
+        "latin": "sanguis",
+        "english": [
+          "blood"
+        ]
+      },
+      {
+        "latin": "statim",
+        "english": [
+          "immediately"
+        ]
+      },
+      {
+        "latin": "trado",
+        "english": [
+          "I hand over"
+        ]
+      },
+      {
+        "latin": "vir",
+        "english": [
+          "man"
+        ]
+      },
+      {
+        "latin": "vita",
+        "english": [
+          "life"
+        ]
+      }
+    ]
+  },
+  {
+    "chapter": 10,
+    "words": [
+      {
+        "latin": "accipio",
+        "english": [
+          "I receive"
+        ]
+      },
+      {
+        "latin": "alius",
+        "english": [
+          "other"
+        ]
+      },
+      {
+        "latin": "annus",
+        "english": [
+          "year"
+        ]
+      },
+      {
+        "latin": "bonus",
+        "english": [
+          "good"
+        ]
+      },
+      {
+        "latin": "contra",
+        "english": [
+          "against"
+        ]
+      },
+      {
+        "latin": "dea",
+        "english": [
+          "goddess"
+        ]
+      },
+      {
+        "latin": "deinde",
+        "english": [
+          "then"
+        ]
+      },
+      {
+        "latin": "fero",
+        "english": [
+          "I bring"
+        ]
+      },
+      {
+        "latin": "fidelis",
+        "english": [
+          "loyal"
+        ]
+      },
+      {
+        "latin": "iacio",
+        "english": [
+          "I throw"
+        ]
+      },
+      {
+        "latin": "locus",
+        "english": [
+          "place"
+        ]
+      },
+      {
+        "latin": "miser",
+        "english": [
+          "unfortunate"
+        ]
+      },
+      {
+        "latin": "novus",
+        "english": [
+          "new"
+        ]
+      },
+      {
+        "latin": "nullus",
+        "english": [
+          "no"
+        ]
+      },
+      {
+        "latin": "occido",
+        "english": [
+          "I kill"
+        ]
+      },
+      {
+        "latin": "pax",
+        "english": [
+          "peace"
+        ]
+      },
+      {
+        "latin": "pereo",
+        "english": [
+          "I perish"
+        ]
+      },
+      {
+        "latin": "sacer",
+        "english": [
+          "sacred"
+        ]
+      },
+      {
+        "latin": "sub",
+        "english": [
+          "under"
+        ]
+      }
+    ]
+  },
+  {
+    "chapter": 11,
+    "words": [
+      {
+        "latin": "absum",
+        "english": [
+          "I am absent"
+        ]
+      },
+      {
+        "latin": "accido",
+        "english": [
+          "I happen"
+        ]
+      },
+      {
+        "latin": "altus",
+        "english": [
+          "high",
+          "deep"
+        ]
+      },
+      {
+        "latin": "bene",
+        "english": [
+          "well"
+        ]
+      },
+      {
+        "latin": "dux",
+        "english": [
+          "leader"
+        ]
+      },
+      {
+        "latin": "flumen",
+        "english": [
+          "river"
+        ]
+      },
+      {
+        "latin": "fortis",
+        "english": [
+          "brave"
+        ]
+      },
+      {
+        "latin": "frustra",
+        "english": [
+          "in vain"
+        ]
+      },
+      {
+        "latin": "fugio",
+        "english": [
+          "I flee"
+        ]
+      },
+      {
+        "latin": "hodie",
+        "english": [
+          "today"
+        ]
+      },
+      {
+        "latin": "ibi",
+        "english": [
+          "there"
+        ]
+      },
+      {
+        "latin": "invenio",
+        "english": [
+          "I find"
+        ]
+      },
+      {
+        "latin": "itaque",
+        "english": [
+          "therefore"
+        ]
+      },
+      {
+        "latin": "mare",
+        "english": [
+          "sea"
+        ]
+      },
+      {
+        "latin": "navigo",
+        "english": [
+          "I sail"
+        ]
+      },
+      {
+        "latin": "navis",
+        "english": [
+          "ship"
+        ]
+      },
+      {
+        "latin": "pro",
+        "english": [
+          "in front of"
+        ]
+      },
+      {
+        "latin": "saevus",
+        "english": [
+          "cruel"
+        ]
+      },
+      {
+        "latin": "solus",
+        "english": [
+          "alone"
+        ]
+      }
+    ]
+  },
+  {
+    "chapter": 12,
+    "words": [
+      {
+        "latin": "caelum",
+        "english": [
+          "sky"
+        ]
+      },
+      {
+        "latin": "caput",
+        "english": [
+          "head"
+        ]
+      },
+      {
+        "latin": "corpus",
+        "english": [
+          "body"
+        ]
+      },
+      {
+        "latin": "crudelis",
+        "english": [
+          "cruel"
+        ]
+      },
+      {
+        "latin": "deleo",
+        "english": [
+          "I destroy"
+        ]
+      },
+      {
+        "latin": "diu",
+        "english": [
+          "for a long time"
+        ]
+      },
+      {
+        "latin": "ianua",
+        "english": [
+          "door"
+        ]
+      },
+      {
+        "latin": "iterum",
+        "english": [
+          "again"
+        ]
+      },
+      {
+        "latin": "mitto",
+        "english": [
+          "I send"
+        ]
+      },
+      {
+        "latin": "offero",
+        "english": [
+          "I offer"
+        ]
+      },
+      {
+        "latin": "quis",
+        "english": [
+          "who"
+        ]
+      },
+      {
+        "latin": "quid",
+        "english": [
+          "what"
+        ]
+      },
+      {
+        "latin": "redeo",
+        "english": [
+          "I return"
+        ]
+      },
+      {
+        "latin": "Roma",
+        "english": [
+          "Rome"
+        ]
+      },
+      {
+        "latin": "servo",
+        "english": [
+          "I save"
+        ]
+      },
+      {
+        "latin": "stultus",
+        "english": [
+          "foolish"
+        ]
+      },
+      {
+        "latin": "supero",
+        "english": [
+          "I overcome"
+        ]
+      },
+      {
+        "latin": "taberna",
+        "english": [
+          "shop"
+        ]
+      },
+      {
+        "latin": "terra",
+        "english": [
+          "ground"
+        ]
+      },
+      {
+        "latin": "traho",
+        "english": [
+          "I pull"
+        ]
+      },
+      {
+        "latin": "vox",
+        "english": [
+          "voice"
+        ]
+      }
+    ]
+  },
+  {
+    "chapter": 13,
+    "words": [
+      {
+        "latin": "coepi",
+        "english": [
+          "I began"
+        ]
+      },
+      {
+        "latin": "consumo",
+        "english": [
+          "I consume"
+        ]
+      },
+      {
+        "latin": "intellego",
+        "english": [
+          "I understand"
+        ]
+      },
+      {
+        "latin": "inter",
+        "english": [
+          "between"
+        ]
+      },
+      {
+        "latin": "labor",
+        "english": [
+          "work"
+        ]
+      },
+      {
+        "latin": "longus",
+        "english": [
+          "long"
+        ]
+      },
+      {
+        "latin": "murus",
+        "english": [
+          "wall"
+        ]
+      },
+      {
+        "latin": "nomen",
+        "english": [
+          "name"
+        ]
+      },
+      {
+        "latin": "paro",
+        "english": [
+          "I prepare"
+        ]
+      },
+      {
+        "latin": "post",
+        "english": [
+          "after"
+        ]
+      },
+      {
+        "latin": "praemium",
+        "english": [
+          "reward"
+        ]
+      },
+      {
+        "latin": "quamquam",
+        "english": [
+          "although"
+        ]
+      },
+      {
+        "latin": "qui",
+        "english": [
+          "who",
+          "which"
+        ]
+      },
+      {
+        "latin": "quomodo",
+        "english": [
+          "how"
+        ]
+      },
+      {
+        "latin": "semper",
+        "english": [
+          "always"
+        ]
+      },
+      {
+        "latin": "summus",
+        "english": [
+          "highest"
+        ]
+      },
+      {
+        "latin": "suus",
+        "english": [
+          "his own"
+        ]
+      },
+      {
+        "latin": "tamen",
+        "english": [
+          "however"
+        ]
+      },
+      {
+        "latin": "vivo",
+        "english": [
+          "I am alive"
+        ]
+      }
+    ]
+  },
+  {
+    "chapter": 14,
+    "words": [
+      {
+        "latin": "amo",
+        "english": [
+          "I love"
+        ]
+      },
+      {
+        "latin": "amor",
+        "english": [
+          "love"
+        ]
+      },
+      {
+        "latin": "cogito",
+        "english": [
+          "I think"
+        ]
+      },
+      {
+        "latin": "conficio",
+        "english": [
+          "I finish"
+        ]
+      },
+      {
+        "latin": "consilium",
+        "english": [
+          "plan"
+        ]
+      },
+      {
+        "latin": "constituo",
+        "english": [
+          "I decide"
+        ]
+      },
+      {
+        "latin": "dirus",
+        "english": [
+          "dreadful"
+        ]
+      },
+      {
+        "latin": "eos",
+        "english": [
+          "them"
+        ]
+      },
+      {
+        "latin": "femina",
+        "english": [
+          "woman"
+        ]
+      },
+      {
+        "latin": "mons",
+        "english": [
+          "mountain"
+        ]
+      },
+      {
+        "latin": "mors",
+        "english": [
+          "death"
+        ]
+      },
+      {
+        "latin": "neco",
+        "english": [
+          "I kill"
+        ]
+      },
+      {
+        "latin": "nescio",
+        "english": [
+          "I do not know"
+        ]
+      },
+      {
+        "latin": "numquam",
+        "english": [
+          "never"
+        ]
+      },
+      {
+        "latin": "ostendo",
+        "english": [
+          "I show"
+        ]
+      },
+      {
+        "latin": "tempus",
+        "english": [
+          "time"
+        ]
+      },
+      {
+        "latin": "terreo",
+        "english": [
+          "I frighten"
+        ]
+      },
+      {
+        "latin": "verbum",
+        "english": [
+          "word"
+        ]
+      }
+    ]
+  },
+  {
+    "chapter": 15,
+    "words": [
+      {
+        "latin": "antea",
+        "english": [
+          "previously"
+        ]
+      },
+      {
+        "latin": "bellum",
+        "english": [
+          "war"
+        ]
+      },
+      {
+        "latin": "cena",
+        "english": [
+          "dinner"
+        ]
+      },
+      {
+        "latin": "ceteri",
+        "english": [
+          "the others"
+        ]
+      },
+      {
+        "latin": "cognosco",
+        "english": [
+          "I find out"
+        ]
+      },
+      {
+        "latin": "comes",
+        "english": [
+          "companion"
+        ]
+      },
+      {
+        "latin": "eo",
+        "english": [
+          "I go"
+        ]
+      },
+      {
+        "latin": "etiam",
+        "english": [
+          "even"
+        ]
+      },
+      {
+        "latin": "ferox",
+        "english": [
+          "fierce"
+        ]
+      },
+      {
+        "latin": "hortus",
+        "english": [
+          "garden"
+        ]
+      },
+      {
+        "latin": "interea",
+        "english": [
+          "meanwhile"
+        ]
+      },
+      {
+        "latin": "iubeo",
+        "english": [
+          "I order"
+        ]
+      },
+      {
+        "latin": "libertus",
+        "english": [
+          "freedman"
+        ]
+      },
+      {
+        "latin": "multum",
+        "english": [
+          "much"
+        ]
+      },
+      {
+        "latin": "nuntio",
+        "english": [
+          "I announce"
+        ]
+      },
+      {
+        "latin": "puto",
+        "english": [
+          "I think"
+        ]
+      },
+      {
+        "latin": "se",
+        "english": [
+          "himself",
+          "herself"
+        ]
+      },
+      {
+        "latin": "simulatque",
+        "english": [
+          "as soon as"
+        ]
+      },
+      {
+        "latin": "villa",
+        "english": [
+          "country house"
+        ]
+      }
+    ]
+  },
+  {
+    "chapter": 16,
+    "words": [
+      {
+        "latin": "ac",
+        "english": [
+          "and"
+        ]
+      },
+      {
+        "latin": "aufero",
+        "english": [
+          "I steal"
+        ]
+      },
+      {
+        "latin": "brevis",
+        "english": [
+          "short"
+        ]
+      },
+      {
+        "latin": "celo",
+        "english": [
+          "I hide"
+        ]
+      },
+      {
+        "latin": "hic",
+        "english": [
+          "this"
+        ]
+      },
+      {
+        "latin": "ille",
+        "english": [
+          "that"
+        ]
+      },
+      {
+        "latin": "imperium",
+        "english": [
+          "empire"
+        ]
+      },
+      {
+        "latin": "lego",
+        "english": [
+          "I read"
+        ]
+      },
+      {
+        "latin": "lux",
+        "english": [
+          "light"
+        ]
+      },
+      {
+        "latin": "oro",
+        "english": [
+          "I beg"
+        ]
+      },
+      {
+        "latin": "princeps",
+        "english": [
+          "chief"
+        ]
+      },
+      {
+        "latin": "quo",
+        "english": [
+          "where to"
+        ]
+      },
+      {
+        "latin": "rapio",
+        "english": [
+          "I seize"
+        ]
+      },
+      {
+        "latin": "regina",
+        "english": [
+          "queen"
+        ]
+      },
+      {
+        "latin": "resisto",
+        "english": [
+          "I resist"
+        ]
+      },
+      {
+        "latin": "revenio",
+        "english": [
+          "I return"
+        ]
+      },
+      {
+        "latin": "scio",
+        "english": [
+          "I know"
+        ]
+      },
+      {
+        "latin": "sentio",
+        "english": [
+          "I feel"
+        ]
+      },
+      {
+        "latin": "si",
+        "english": [
+          "if"
+        ]
+      },
+      {
+        "latin": "sine",
+        "english": [
+          "without"
+        ]
+      }
+    ]
+  }
+]

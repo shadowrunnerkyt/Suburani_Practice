@@ -1,0 +1,544 @@
+{
+  "questions": [
+    {
+      "chapter": 1,
+      "question": "Choose the form meaning “I sleep”.",
+      "answer": "dormio",
+      "distractors": [
+        "dormis",
+        "dormit",
+        "dormiunt"
+      ],
+      "explanation": "The first-person singular ends in -o."
+    },
+    {
+      "chapter": 1,
+      "question": "Choose the form meaning “you (one person) work”.",
+      "answer": "laboras",
+      "distractors": [
+        "laboro",
+        "laborat",
+        "laborant"
+      ],
+      "explanation": "-s marks second-person singular."
+    },
+    {
+      "chapter": 1,
+      "question": "Choose the form meaning “she reads”.",
+      "answer": "legit",
+      "distractors": [
+        "lego",
+        "legis",
+        "legunt"
+      ],
+      "explanation": "-t marks third-person singular."
+    },
+    {
+      "chapter": 2,
+      "question": "Choose the accusative singular of filia.",
+      "answer": "filiam",
+      "distractors": [
+        "filia",
+        "filiae",
+        "filias"
+      ],
+      "explanation": "The direct object uses -am."
+    },
+    {
+      "chapter": 2,
+      "question": "Choose the accusative singular of filius.",
+      "answer": "filium",
+      "distractors": [
+        "filius",
+        "filii",
+        "filios"
+      ],
+      "explanation": "Second-declension masculine accusative singular ends in -um."
+    },
+    {
+      "chapter": 2,
+      "question": "In filia filium videt, which word is the subject?",
+      "answer": "filia",
+      "distractors": [
+        "filium",
+        "videt",
+        "none"
+      ],
+      "explanation": "Filia is nominative; filium is the object."
+    },
+    {
+      "chapter": 3,
+      "question": "Choose the nominative plural of equus.",
+      "answer": "equi",
+      "distractors": [
+        "equos",
+        "equum",
+        "equus"
+      ],
+      "explanation": "-i is nominative plural here."
+    },
+    {
+      "chapter": 3,
+      "question": "Choose the accusative plural of amicus.",
+      "answer": "amicos",
+      "distractors": [
+        "amici",
+        "amicum",
+        "amicus"
+      ],
+      "explanation": "-os is accusative plural here."
+    },
+    {
+      "chapter": 3,
+      "question": "Which means “they run”?",
+      "answer": "currunt",
+      "distractors": [
+        "currit",
+        "curro",
+        "curris"
+      ],
+      "explanation": "-unt marks third-person plural."
+    },
+    {
+      "chapter": 4,
+      "question": "Choose the plural of donum as a direct object.",
+      "answer": "dona",
+      "distractors": [
+        "donum",
+        "donos",
+        "doni"
+      ],
+      "explanation": "Neuter nominative and accusative plural end in -a."
+    },
+    {
+      "chapter": 4,
+      "question": "Which means “we praise”?",
+      "answer": "laudamus",
+      "distractors": [
+        "laudatis",
+        "laudant",
+        "laudat"
+      ],
+      "explanation": "-mus marks first-person plural."
+    },
+    {
+      "chapter": 4,
+      "question": "Which means “you all come”?",
+      "answer": "venitis",
+      "distractors": [
+        "venimus",
+        "veniunt",
+        "venit"
+      ],
+      "explanation": "-tis marks second-person plural."
+    },
+    {
+      "chapter": 5,
+      "question": "Choose the infinitive meaning “to hear”.",
+      "answer": "audire",
+      "distractors": [
+        "audio",
+        "audit",
+        "audiunt"
+      ],
+      "explanation": "The present infinitive ends in -ire here."
+    },
+    {
+      "chapter": 5,
+      "question": "Which means “I am able”?",
+      "answer": "possum",
+      "distractors": [
+        "potest",
+        "potes",
+        "possunt"
+      ],
+      "explanation": "Possum is first-person singular."
+    },
+    {
+      "chapter": 5,
+      "question": "Which means “she does not want”?",
+      "answer": "non vult",
+      "distractors": [
+        "volo",
+        "vult",
+        "nolumus"
+      ],
+      "explanation": "Non vult is the third-person singular of nolo."
+    },
+    {
+      "chapter": 6,
+      "question": "Which phrase means “out of the apartment building”?",
+      "answer": "ex insula",
+      "distractors": [
+        "ex insulam",
+        "ad insula",
+        "prope insula"
+      ],
+      "explanation": "Ex takes the ablative."
+    },
+    {
+      "chapter": 6,
+      "question": "Which phrase means “toward the city”?",
+      "answer": "ad urbem",
+      "distractors": [
+        "ad urbe",
+        "ex urbem",
+        "ab urbem"
+      ],
+      "explanation": "Ad takes the accusative."
+    },
+    {
+      "chapter": 6,
+      "question": "Choose the ablative plural of maritus.",
+      "answer": "maritis",
+      "distractors": [
+        "maritos",
+        "mariti",
+        "maritum"
+      ],
+      "explanation": "-is is ablative plural for second-declension nouns."
+    },
+    {
+      "chapter": 7,
+      "question": "Which means “he was fighting”?",
+      "answer": "pugnabat",
+      "distractors": [
+        "pugnat",
+        "pugnavit",
+        "pugnant"
+      ],
+      "explanation": "-ba- marks imperfect ongoing action."
+    },
+    {
+      "chapter": 7,
+      "question": "Which means “I told”?",
+      "answer": "narravi",
+      "distractors": [
+        "narro",
+        "narrabam",
+        "narrat"
+      ],
+      "explanation": "-vi marks this perfect first-person singular."
+    },
+    {
+      "chapter": 8,
+      "question": "Which means “she drank”?",
+      "answer": "bibit (perfect)",
+      "distractors": [
+        "bibebat",
+        "bibunt",
+        "bibo"
+      ],
+      "explanation": "Bibi has perfect third-person bibit, identical in spelling to present bibit."
+    },
+    {
+      "chapter": 8,
+      "question": "Choose the superlative of magnus.",
+      "answer": "maximus",
+      "distractors": [
+        "maior",
+        "magnus",
+        "magni"
+      ],
+      "explanation": "Maximus means greatest."
+    },
+    {
+      "chapter": 9,
+      "question": "Choose the dative singular of domina.",
+      "answer": "dominae",
+      "distractors": [
+        "dominam",
+        "domina",
+        "dominas"
+      ],
+      "explanation": "Dative singular first declension ends in -ae."
+    },
+    {
+      "chapter": 9,
+      "question": "In puella amico donum dat, which is the recipient?",
+      "answer": "amico",
+      "distractors": [
+        "puella",
+        "donum",
+        "dat"
+      ],
+      "explanation": "The dative amico identifies the recipient."
+    },
+    {
+      "chapter": 10,
+      "question": "Choose the adjective agreeing with dea (nominative singular).",
+      "answer": "bona",
+      "distractors": [
+        "bonus",
+        "bonum",
+        "bonas"
+      ],
+      "explanation": "Feminine nominative singular is bona."
+    },
+    {
+      "chapter": 10,
+      "question": "Choose the adjective agreeing with donum (nominative singular).",
+      "answer": "bonum",
+      "distractors": [
+        "bona",
+        "bonus",
+        "boni"
+      ],
+      "explanation": "Neuter nominative singular is bonum."
+    },
+    {
+      "chapter": 11,
+      "question": "Choose the genitive singular of navis.",
+      "answer": "navis",
+      "distractors": [
+        "navem",
+        "navi",
+        "naves"
+      ],
+      "explanation": "Navis is also the genitive singular."
+    },
+    {
+      "chapter": 11,
+      "question": "What does -que attached to a word mean?",
+      "answer": "and",
+      "distractors": [
+        "or",
+        "not",
+        "because"
+      ],
+      "explanation": "-que joins words or phrases."
+    },
+    {
+      "chapter": 12,
+      "question": "Choose the command to one person: “Save!”",
+      "answer": "serva",
+      "distractors": [
+        "servat",
+        "servare",
+        "servant"
+      ],
+      "explanation": "First-conjugation singular imperative ends in -a."
+    },
+    {
+      "chapter": 12,
+      "question": "Choose the vocative singular of dominus.",
+      "answer": "domine",
+      "distractors": [
+        "dominus",
+        "dominum",
+        "domini"
+      ],
+      "explanation": "The vocative of most -us nouns ends in -e."
+    },
+    {
+      "chapter": 13,
+      "question": "Choose the relative pronoun for a feminine singular subject.",
+      "answer": "quae",
+      "distractors": [
+        "qui",
+        "quod",
+        "quem"
+      ],
+      "explanation": "Quae is feminine nominative singular."
+    },
+    {
+      "chapter": 13,
+      "question": "Choose the relative pronoun for a masculine singular direct object.",
+      "answer": "quem",
+      "distractors": [
+        "qui",
+        "quae",
+        "quod"
+      ],
+      "explanation": "Quem is masculine accusative singular."
+    },
+    {
+      "chapter": 14,
+      "question": "Which means “I will love”?",
+      "answer": "amabo",
+      "distractors": [
+        "amabam",
+        "amavi",
+        "amo"
+      ],
+      "explanation": "-bo marks first-conjugation future first person."
+    },
+    {
+      "chapter": 14,
+      "question": "Choose the comparative of longus.",
+      "answer": "longior",
+      "distractors": [
+        "longissimus",
+        "longus",
+        "longum"
+      ],
+      "explanation": "Longior means longer."
+    },
+    {
+      "chapter": 15,
+      "question": "In putat puerum dormire, what is puerum?",
+      "answer": "subject of the infinitive",
+      "distractors": [
+        "main verb",
+        "indirect object",
+        "imperative"
+      ],
+      "explanation": "Indirect statement uses an accusative subject and infinitive."
+    },
+    {
+      "chapter": 15,
+      "question": "In puella putat se vincere, whom does se refer to?",
+      "answer": "puella",
+      "distractors": [
+        "another girl",
+        "the opponent",
+        "no one"
+      ],
+      "explanation": "Reflexive se refers back to the reporting subject."
+    },
+    {
+      "chapter": 16,
+      "question": "Choose the feminine nominative singular of hic.",
+      "answer": "haec",
+      "distractors": [
+        "hoc",
+        "hunc",
+        "ille"
+      ],
+      "explanation": "Haec is feminine nominative singular."
+    },
+    {
+      "chapter": 16,
+      "question": "Choose the neuter nominative singular of ille.",
+      "answer": "illud",
+      "distractors": [
+        "illa",
+        "illum",
+        "illi"
+      ],
+      "explanation": "Illud is neuter nominative singular."
+    }
+  ],
+  "verbs": [
+    {
+      "stem": "labor",
+      "english": "work",
+      "conjugation": 1,
+      "chapter": 1
+    },
+    {
+      "stem": "dorm",
+      "english": "sleep",
+      "conjugation": 4,
+      "chapter": 1
+    },
+    {
+      "stem": "leg",
+      "english": "read",
+      "conjugation": 3,
+      "chapter": 1
+    },
+    {
+      "stem": "rid",
+      "english": "laugh",
+      "conjugation": 2,
+      "chapter": 1
+    },
+    {
+      "stem": "spect",
+      "english": "watch",
+      "conjugation": 1,
+      "chapter": 2
+    },
+    {
+      "stem": "voc",
+      "english": "call",
+      "conjugation": 1,
+      "chapter": 2
+    },
+    {
+      "stem": "vid",
+      "english": "see",
+      "conjugation": 2,
+      "chapter": 2
+    },
+    {
+      "stem": "habit",
+      "english": "live",
+      "conjugation": 1,
+      "chapter": 2
+    },
+    {
+      "stem": "ambul",
+      "english": "walk",
+      "conjugation": 1,
+      "chapter": 3
+    },
+    {
+      "stem": "curr",
+      "english": "run",
+      "conjugation": 3,
+      "chapter": 3
+    },
+    {
+      "stem": "clam",
+      "english": "shout",
+      "conjugation": 1,
+      "chapter": 3
+    },
+    {
+      "stem": "festin",
+      "english": "hurry",
+      "conjugation": 1,
+      "chapter": 3
+    },
+    {
+      "stem": "laud",
+      "english": "praise",
+      "conjugation": 1,
+      "chapter": 4
+    },
+    {
+      "stem": "ven",
+      "english": "come",
+      "conjugation": 4,
+      "chapter": 4
+    },
+    {
+      "stem": "ten",
+      "english": "hold",
+      "conjugation": 2,
+      "chapter": 4
+    },
+    {
+      "stem": "port",
+      "english": "carry",
+      "conjugation": 1,
+      "chapter": 5
+    },
+    {
+      "stem": "aud",
+      "english": "hear",
+      "conjugation": 4,
+      "chapter": 5
+    },
+    {
+      "stem": "tim",
+      "english": "fear",
+      "conjugation": 2,
+      "chapter": 5
+    },
+    {
+      "stem": "rog",
+      "english": "ask",
+      "conjugation": 1,
+      "chapter": 6
+    },
+    {
+      "stem": "sed",
+      "english": "sit",
+      "conjugation": 2,
+      "chapter": 6
+    }
+  ]
+}

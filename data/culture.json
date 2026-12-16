@@ -1,0 +1,178 @@
+[
+  {
+    "chapter": 1,
+    "question": "What was an insula in urban Rome?",
+    "answer": "Apartment building",
+    "distractors": [
+      "Temple",
+      "Public bath",
+      "Military fort"
+    ],
+    "explanation": "Many Romans rented rooms in multi-storey buildings."
+  },
+  {
+    "chapter": 2,
+    "question": "Who were the mythical twin founders associated with Rome?",
+    "answer": "Romulus and Remus",
+    "distractors": [
+      "Castor and Pollux",
+      "Theseus and Perseus",
+      "Hector and Paris"
+    ],
+    "explanation": "Romulus traditionally founded Rome after conflict with Remus."
+  },
+  {
+    "chapter": 3,
+    "question": "Where were chariot races held in Rome?",
+    "answer": "Circus Maximus",
+    "distractors": [
+      "Pantheon",
+      "Forum",
+      "Curia"
+    ],
+    "explanation": "The Circus Maximus was a major racing venue."
+  },
+  {
+    "chapter": 4,
+    "question": "Who was the Roman king of the gods?",
+    "answer": "Jupiter",
+    "distractors": [
+      "Mars",
+      "Neptune",
+      "Mercury"
+    ],
+    "explanation": "Jupiter was associated with the sky and thunder."
+  },
+  {
+    "chapter": 5,
+    "question": "What carried water into Roman cities?",
+    "answer": "Aqueducts",
+    "distractors": [
+      "Amphitheaters",
+      "Triumphal arches",
+      "Basilicas"
+    ],
+    "explanation": "Aqueducts conveyed water by gravity."
+  },
+  {
+    "chapter": 6,
+    "question": "What is manumission?",
+    "answer": "Freeing an enslaved person",
+    "distractors": [
+      "Enlisting a soldier",
+      "Electing a consul",
+      "Collecting rent"
+    ],
+    "explanation": "Manumission legally released an enslaved person."
+  },
+  {
+    "chapter": 7,
+    "question": "What is the modern name of Londinium?",
+    "answer": "London",
+    "distractors": [
+      "York",
+      "Bath",
+      "Colchester"
+    ],
+    "explanation": "Londinium developed into London."
+  },
+  {
+    "chapter": 8,
+    "question": "Camulodunum is modern-day which town?",
+    "answer": "Colchester",
+    "distractors": [
+      "London",
+      "York",
+      "Bath"
+    ],
+    "explanation": "Camulodunum was a major Roman settlement."
+  },
+  {
+    "chapter": 9,
+    "question": "Who led a major revolt against Roman rule in Britain?",
+    "answer": "Boudica",
+    "distractors": [
+      "Cleopatra",
+      "Livia",
+      "Agrippina"
+    ],
+    "explanation": "Boudica led the Iceni uprising."
+  },
+  {
+    "chapter": 10,
+    "question": "Which modern city was Aquae Sulis?",
+    "answer": "Bath",
+    "distractors": [
+      "Dover",
+      "London",
+      "Canterbury"
+    ],
+    "explanation": "Its hot springs were sacred to Sulis Minerva."
+  },
+  {
+    "chapter": 11,
+    "question": "What was a major danger to ancient Mediterranean shipping?",
+    "answer": "Piracy",
+    "distractors": [
+      "Avalanches",
+      "Desert sandstorms",
+      "Volcanic ash on roads"
+    ],
+    "explanation": "Pirates threatened maritime trade."
+  },
+  {
+    "chapter": 12,
+    "question": "Which emperor ruled during the Great Fire of Rome in AD 64?",
+    "answer": "Nero",
+    "distractors": [
+      "Augustus",
+      "Trajan",
+      "Hadrian"
+    ],
+    "explanation": "Nero ruled from AD 54 to 68."
+  },
+  {
+    "chapter": 13,
+    "question": "What is the modern name of Arelate?",
+    "answer": "Arles",
+    "distractors": [
+      "Paris",
+      "Lyon",
+      "Nice"
+    ],
+    "explanation": "Arelate was a Roman city in southern Gaul."
+  },
+  {
+    "chapter": 14,
+    "question": "What are tesserae?",
+    "answer": "Small pieces used in mosaics",
+    "distractors": [
+      "Roof beams",
+      "Writing tablets",
+      "Water pipes"
+    ],
+    "explanation": "Mosaics are assembled from small pieces of stone or glass."
+  },
+  {
+    "chapter": 15,
+    "question": "What was a Roman villa commonly used for?",
+    "answer": "Country residence and estate",
+    "distractors": [
+      "Public law court",
+      "Chariot racing",
+      "City gate"
+    ],
+    "explanation": "Villas could be agricultural estates and residences."
+  },
+  {
+    "chapter": 16,
+    "question": "In myth, Arachne challenged which goddess at weaving?",
+    "answer": "Minerva",
+    "distractors": [
+      "Juno",
+      "Vesta",
+      "Venus"
+    ],
+    "explanation": "Minerva was associated with crafts and wisdom."
+  }
+]

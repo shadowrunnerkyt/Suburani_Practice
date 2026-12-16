@@ -1,0 +1,128 @@
+[
+  {
+    "chapter": 2,
+    "latin": "filia filium videt",
+    "english": "the daughter sees the son",
+    "explanation": "Filia is subject; filium is object."
+  },
+  {
+    "chapter": 2,
+    "latin": "pater cibum habet",
+    "english": "the father has food",
+    "explanation": "Cibum is accusative singular."
+  },
+  {
+    "chapter": 3,
+    "latin": "amici currunt",
+    "english": "the friends run",
+    "explanation": "Amici and currunt are plural."
+  },
+  {
+    "chapter": 3,
+    "latin": "senator equos spectat",
+    "english": "the senator watches the horses",
+    "explanation": "Equos is accusative plural."
+  },
+  {
+    "chapter": 4,
+    "latin": "puella dona tenet",
+    "english": "the girl holds the gifts",
+    "explanation": "Dona is neuter plural."
+  },
+  {
+    "chapter": 4,
+    "latin": "nos venimus",
+    "english": "we come",
+    "explanation": "Venimus is first-person plural."
+  },
+  {
+    "chapter": 5,
+    "latin": "puella dormire vult",
+    "english": "the girl wants to sleep",
+    "explanation": "Vult is followed by an infinitive."
+  },
+  {
+    "chapter": 5,
+    "latin": "aquam portare possum",
+    "english": "i can carry water",
+    "explanation": "Possum takes the infinitive portare."
+  },
+  {
+    "chapter": 6,
+    "latin": "mater ex insula discedit",
+    "english": "the mother leaves the apartment building",
+    "explanation": "Ex takes ablative insula."
+  },
+  {
+    "chapter": 6,
+    "latin": "maritus prope forum stat",
+    "english": "the husband stands near the marketplace",
+    "explanation": "Prope takes accusative forum."
+  },
+  {
+    "chapter": 7,
+    "latin": "puer pugnabat",
+    "english": "the boy was fighting",
+    "explanation": "Imperfect describes ongoing past action."
+  },
+  {
+    "chapter": 7,
+    "latin": "nauta epistulam narravit",
+    "english": "the sailor told the letter",
+    "explanation": "Narravit is perfect."
+  },
+  {
+    "chapter": 8,
+    "latin": "senex surrexit",
+    "english": "the old man got up",
+    "explanation": "Surrexit is an irregular perfect."
+  },
+  {
+    "chapter": 9,
+    "latin": "puella amico donum dat",
+    "english": "the girl gives a gift to the friend",
+    "explanation": "Amico is dative."
+  },
+  {
+    "chapter": 10,
+    "latin": "dea bona adest",
+    "english": "the good goddess is present",
+    "explanation": "Bona agrees with dea."
+  },
+  {
+    "chapter": 11,
+    "latin": "dux navis adest",
+    "english": "the leader of the ship is present",
+    "explanation": "Navis is genitive."
+  },
+  {
+    "chapter": 12,
+    "latin": "serva puellam",
+    "english": "save the girl",
+    "explanation": "Serva is singular imperative."
+  },
+  {
+    "chapter": 13,
+    "latin": "puer qui currit clamat",
+    "english": "the boy who runs shouts",
+    "explanation": "Qui introduces a relative clause."
+  },
+  {
+    "chapter": 14,
+    "latin": "puella laborabit",
+    "english": "the girl will work",
+    "explanation": "Laborabit is future."
+  },
+  {
+    "chapter": 15,
+    "latin": "puto puerum dormire",
+    "english": "i think that the boy is sleeping",
+    "explanation": "Accusative puerum plus infinitive dormire."
+  },
+  {
+    "chapter": 16,
+    "latin": "haec puella ridet",
+    "english": "this girl laughs",
+    "explanation": "Haec agrees with puella."
+  }
+]
